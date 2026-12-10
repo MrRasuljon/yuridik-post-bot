@@ -326,5 +326,12 @@
     "topic": "Kassa va peshtaxtadagi narx farqi",
     "rasm": true,
     "message_id": 165
+  },
+  {
+    "date": "2026-12-11 00:24",
+    "rubric": "Namuna hujjat",
+    "topic": "Oddiy ishonchnoma yozish qoidalari",
+    "rasm": true,
+    "message_id": 166
   }
 ]
